@@ -1,4 +1,4 @@
-# Contributing to Genesis R
+# Contributing to Genesis Archon
 
 > Contributions are by permission only. See `LICENSE`.
 
