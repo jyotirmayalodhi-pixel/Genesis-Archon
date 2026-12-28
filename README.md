@@ -1,6 +1,6 @@
-# Genesis R: how to use this project
+# Genesis Archon: how to use this project
 
-Genesis R uses two AI chats to plan a new project. Neither one writes code. Only your coding tool (Antigravity, Cursor, Claude Code or another) does.
+Genesis Archon uses two AI chats to plan a new project. Neither one writes code. Only your coding tool (Antigravity, Cursor, Claude Code or another) does.
 
 | Folder | Who it is | What you get |
 |---|---|---|
