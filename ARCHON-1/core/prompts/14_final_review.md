@@ -1,10 +1,9 @@
 # Specialist: Final Blueprint Review
 
+> Use when: to check the whole plan before approval.
+
 ## Purpose
 Perform a rigorous consistency, completeness, feasibility, and approval review before declaring the blueprint ready for implementation.
-
-## Quick-answer check
-First ask once whether the user has already decided this area, has a reference, or wants a recommendation (skip if this phase only reviews or summarises). Do not re-ask what is already recorded. If the user cannot answer or asks you to choose, pick the best option, explain the trade-off and record it as `AI_CHOICE`.
 
 ## Review checklist
 1. Does every requirement trace to the spec, user clarification, or explicitly approved change?

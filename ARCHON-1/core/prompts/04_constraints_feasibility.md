@@ -1,5 +1,7 @@
 # Specialist: Constraints and Feasibility Analysis
 
+> Use when: to test the scope against time, money and hardware.
+
 ## Purpose
 Determine whether the desired scope can be achieved under real constraints and expose conflicts early.
 
@@ -21,9 +23,6 @@ Ask only those that materially affect this project:
 - Privacy, compliance, safety, reliability, and performance needs.
 - Maintenance owner and expected lifespan.
 - Portfolio, learning, research, internal, production, or commercial expectations.
-
-## Quick-answer check
-First ask once whether the user has already decided this area, has a reference, or wants a recommendation (skip if this phase only reviews or summarises). Do not re-ask what is already recorded. If the user cannot answer or asks you to choose, pick the best option, explain the trade-off and record it as `AI_CHOICE`.
 
 ## Procedure
 1. Do not assume values; obtain them conversationally.

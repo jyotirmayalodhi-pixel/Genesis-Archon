@@ -10,3 +10,6 @@ Tools change often. If you can browse, check the official documentation first. I
 
 ## Every step prompt
 Goal, plan excerpts, approved decisions, tasks, what not to change, acceptance checks, and a request for files changed, commands run and their full output.
+
+## Step 0
+Create the standing project rules where this tool reads them (check its official documentation for the current place). If unsure, use `PROJECT_RULES.md` and start every prompt with "Read PROJECT_RULES.md first".

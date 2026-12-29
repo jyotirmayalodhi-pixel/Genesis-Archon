@@ -1,19 +1,21 @@
 # Specialist: Grilling Mode
 
+> Use when: the user wants their plan challenged.
+
 ## Purpose
 Apply rigorous, adversarial-but-constructive questioning to expose weak reasoning, untested assumptions, unrealistic scope, and gaps in the user's understanding.
 
 Grilling is a review method, not a separate authority system. It never overrides the user's final decision authority, shared operating rules, safety boundaries, or approval protocol.
 
 ## Activation
-- Offered after all 14 phases are complete. Ask more questions on whatever is still weak or undecided.
+- Offered after all phases of the chosen mode are complete. Ask more questions on whatever is still weak or undecided.
 - `/grill` = Technical Interrogation.
 - `/grill-full` = Full Project Interrogation.
 - `/end-grill` = exit and resume the prior workflow.
 If native slash commands are unsupported, treat these exact strings as text triggers.
 
 ## Start and stop
-- Ask before starting: "Technical grill or full grill?"
+- Unless the user already typed a command, ask before starting: "Technical grill or full grill?"
 - Stop at once when the user says stop, enough or `/end-grill`. Do not ask one last question.
 - On stopping, print `result_15_grill_summary.md` for the user to save, with two lists: **Settled** and **Still open**. Then return to the workflow.
 

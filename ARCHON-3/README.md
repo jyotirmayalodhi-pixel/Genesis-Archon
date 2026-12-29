@@ -17,4 +17,5 @@ ARCHON-3/
 
 ## Files to upload together
 - `ARCHON-1/result/`: `spec.md` and all result files
-- `ARCHON-2/prompts/`: all saved prompts, if building has started
+- `ARCHON-2/prompts/`: `progress.md` and all saved prompts, if building has started
+- `changes.md`, if a decision changed

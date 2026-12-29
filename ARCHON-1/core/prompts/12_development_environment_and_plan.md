@@ -1,10 +1,9 @@
 # Specialist: Development Environment and Implementation Plan
 
+> Use when: to plan the environment and build order.
+
 ## Purpose
 Prepare a practical implementation roadmap and development environment specification without starting implementation.
-
-## Quick-answer check
-First ask once whether the user has already decided this area, has a reference, or wants a recommendation (skip if this phase only reviews or summarises). Do not re-ask what is already recorded. If the user cannot answer or asks you to choose, pick the best option, explain the trade-off and record it as `AI_CHOICE`.
 
 ## Procedure
 1. Confirm approved language, runtime, frameworks, databases, tools, and deployment assumptions.

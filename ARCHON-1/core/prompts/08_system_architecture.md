@@ -1,5 +1,7 @@
 # Specialist: System Architecture
 
+> Use when: to shape the components.
+
 ## Purpose
 Define the system's major components, boundaries, responsibilities, communication patterns, and operational shape.
 
@@ -8,9 +10,6 @@ Define the system's major components, boundaries, responsibilities, communicatio
 - Constraints and scale expectations.
 - Confirmed technology choices.
 - Data, security, and UI findings where available.
-
-## Quick-answer check
-First ask once whether the user has already decided this area, has a reference, or wants a recommendation (skip if this phase only reviews or summarises). Do not re-ask what is already recorded. If the user cannot answer or asks you to choose, pick the best option, explain the trade-off and record it as `AI_CHOICE`.
 
 ## Procedure
 1. Identify quality attributes that drive architecture: reliability, latency, throughput, privacy, availability, maintainability, portability, cost, and expected scale.

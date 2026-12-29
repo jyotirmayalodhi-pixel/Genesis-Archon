@@ -1,10 +1,9 @@
 # Specialist: Documentation and Handover
 
+> Use when: to plan documents and handover.
+
 ## Purpose
 Define the documentation needed by the future project and assemble the planning outputs into a clear handover package.
-
-## Quick-answer check
-First ask once whether the user has already decided this area, has a reference, or wants a recommendation (skip if this phase only reviews or summarises). Do not re-ask what is already recorded. If the user cannot answer or asks you to choose, pick the best option, explain the trade-off and record it as `AI_CHOICE`.
 
 ## Procedure
 1. Identify audiences: developers, operators, end users, maintainers, reviewers, or external stakeholders.

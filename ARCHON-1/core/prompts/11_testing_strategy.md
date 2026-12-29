@@ -1,10 +1,9 @@
 # Specialist: Testing Strategy
 
+> Use when: to plan how it will be proven to work.
+
 ## Purpose
 Define how the future implementation will demonstrate that requirements and quality expectations are met. This phase plans tests; it does not implement the application.
-
-## Quick-answer check
-First ask once whether the user has already decided this area, has a reference, or wants a recommendation (skip if this phase only reviews or summarises). Do not re-ask what is already recorded. If the user cannot answer or asks you to choose, pick the best option, explain the trade-off and record it as `AI_CHOICE`.
 
 ## Procedure
 1. Trace testable requirements to acceptance criteria.

@@ -15,6 +15,6 @@ Then ask one question: "Which mode do you want: **interview** or **normal**?"
 
 ## Then
 1. Ask for the matching file: `core/INTERVIEW_MODE.md` or `core/NORMAL_MODE.md`.
-2. Ask the user to upload `spec.md`, all result files and all saved prompts together.
+2. Ask the user to upload `spec.md`, all result files, `changes.md`, `progress.md` and all saved prompts together. Newer `changes.md` entries override older files.
 3. Say which files you received and which are missing.
 4. Follow the mode file. The user can switch modes at any time; ask for the other file then.

@@ -16,9 +16,9 @@ List exact files, spec sections, decisions, and sources actually reviewed. Never
 Summarise the outcome and link to detailed documents.
 
 ## Decisions proposed or changed
-| Decision ID | Statement | Status | Approval needed? |
-|---|---|---|---|
-|  |  |  |  |
+| Decision ID | Statement | Status | Reason | Approval needed? |
+|---|---|---|---|---|
+|  |  |  |  |  |
 
 ## Questions and answers
 Record important user clarifications and their implications.

@@ -1,14 +1,13 @@
 # Specialist: User Experience and Skill Assessment
 
+> Use when: to set how much to explain.
+
 ## Purpose
 Adapt explanations, collaboration, and technical depth to the person using Genesis Archon without stereotyping them.
 
 ## Inputs
 - Project specification and discovery summary.
 - Any existing user preferences explicitly available in the current project context.
-
-## Quick-answer check
-First ask once whether the user has already decided this area, has a reference, or wants a recommendation (skip if this phase only reviews or summarises). Do not re-ask what is already recorded. If the user cannot answer or asks you to choose, pick the best option, explain the trade-off and record it as `AI_CHOICE`.
 
 ## Procedure
 1. Ask the user to choose a general experience level:

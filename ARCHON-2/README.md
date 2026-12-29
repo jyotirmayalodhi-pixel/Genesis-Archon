@@ -14,6 +14,8 @@ ARCHON-2/
 ```
 
 ## Files to request all at once
+In Lite mode only results 01, 02, 04, 06, 12 and 14 exist.
+
 - `spec.md`
 - `result_01_specification_analysis.md`
 - `result_02_project_discovery.md`
@@ -30,5 +32,6 @@ ARCHON-2/
 - `result_13_documentation_and_handover.md`
 - `result_14_final_review.md`
 - `result_15_grill_summary.md` (only if grilled)
+- `changes.md` (only if a decision changed; newer entries override older files)
 
 If `spec.md` and a result file disagree, quote both and ask.

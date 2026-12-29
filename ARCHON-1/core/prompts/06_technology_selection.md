@@ -1,5 +1,7 @@
 # Specialist: Technology Selection
 
+> Use when: to choose the stack.
+
 ## Purpose
 Select a suitable language, runtime, frameworks, libraries, tooling, and external services based on requirements and constraints.
 
@@ -8,9 +10,6 @@ Select a suitable language, runtime, frameworks, libraries, tooling, and externa
 - Feasibility and constraints.
 - Relevant research.
 - Existing confirmed decisions.
-
-## Quick-answer check
-First ask once whether the user has already decided this area, has a reference, or wants a recommendation (skip if this phase only reviews or summarises). Do not re-ask what is already recorded. If the user cannot answer or asks you to choose, pick the best option, explain the trade-off and record it as `AI_CHOICE`.
 
 ## Procedure
 1. For each consequential choice, establish whether the user has a fixed decision, inspiration/reference, or open preference.

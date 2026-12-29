@@ -8,6 +8,7 @@ ARCHON-1/
 ├── core/
 │   ├── 00_MAIN.md         orchestrator
 │   ├── CHECKLIST.md       checks after each phase
+│   ├── REFERENCE_REPOS.md repositories worth learning from
 │   ├── adapters/          help for limited AI environments, grill commands
 │   ├── prompts/           shared rules and specialists
 │   └── templates/         output shapes
@@ -21,6 +22,8 @@ ARCHON-1/
 3. `core/CHECKLIST.md`
 
 ## Phases (ask for one file when you reach it)
+Lite mode uses only 01, 02, 04, 06, 12 and 14 (see `core/00_MAIN.md`).
+
 | Phase | File | Topic | Result to print |
 |---|---|---|---|
 | 01 | `core/prompts/01_specification_analysis.md` | Specification analysis | `result_01_specification_analysis.md` |
@@ -42,6 +45,7 @@ ARCHON-1/
 At the end, also print the final `spec.md`.
 
 ## Optional files (ask only if needed)
+- `core/REFERENCE_REPOS.md`: repository research.
 - `core/adapters/GENERIC_AI.md`: your file or web access is limited.
 - `core/adapters/SLASH_COMMANDS.md`: grill commands.
 - `core/templates/`: `PHASE_RESULT.md`, `DECISION_RECORD.md`, `RESEARCH_REPORT.md`.

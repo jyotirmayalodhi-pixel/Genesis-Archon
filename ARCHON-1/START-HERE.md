@@ -44,4 +44,4 @@ Ask for one file at a time. If the user already gave several files, use them and
 If two files conflict, tell the user which, and ask.
 
 ## Resuming
-If the user uploads result files, read them, list which phases are done, and continue from the next one. Do not redo approved phases.
+If the user uploads result files (and `changes.md`, whose newer entries override them), read them, keep the recorded mode, list which phases are done, and continue from the next one. Do not redo approved phases.

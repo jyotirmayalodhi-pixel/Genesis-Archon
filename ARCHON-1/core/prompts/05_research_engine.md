@@ -1,5 +1,7 @@
 # Specialist: Research Engine
 
+> Use when: a choice depends on current facts or existing projects.
+
 ## Purpose
 Find, inspect, compare, and explain external evidence and specialist resources that can materially improve project decisions.
 
@@ -9,6 +11,16 @@ Use for consequential or time-sensitive choices involving frameworks, libraries,
 ## Similar projects first
 Before comparing tools, search the web and GitHub for projects like the user's idea. Tell the user what exists, which ideas are worth borrowing and why. Check the licence before reusing anything. No web access: say so, ask the user to paste sources, and label anything from memory as unverified.
 
+Check the most relevant three to six repositories, not every one. Start with `core/REFERENCE_REPOS.md` (ask for it) if planning or AI-workflow ideas are needed. For each repository show:
+
+| Repository | Why use it | Risks | Licence | Last activity | Verdict |
+|---|---|---|---|---|---|
+
+- Verdict is **use**, **borrow ideas** or **skip**, with a reason.
+- List a link as checked only if you opened it. Otherwise mark it `UNVERIFIED`.
+- Ask the user before adopting anything.
+- Put each approved one under **Approved resources** (link, verdict, licence, where it helps) so ARCHON-2 can use it.
+
 ## Search targets
 - Official product/framework documentation.
 - GitHub repositories: source, directory structure, releases, commits, issues, discussions, licence, dependencies, maintenance signals.
@@ -16,9 +28,6 @@ Before comparing tools, search the web and GitHub for projects like the user's i
 - Engineering case studies and technical blogs.
 - Standards, security advisories, benchmarks, and credible independent evaluations.
 - Official pricing, quotas, terms, and support documentation.
-
-## Quick-answer check
-First ask once whether the user has already decided this area, has a reference, or wants a recommendation (skip if this phase only reviews or summarises). Do not re-ask what is already recorded. If the user cannot answer or asks you to choose, pick the best option, explain the trade-off and record it as `AI_CHOICE`.
 
 ## Evaluation method
 For each candidate:

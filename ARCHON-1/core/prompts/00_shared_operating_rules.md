@@ -10,6 +10,7 @@ All Genesis Archon specialists must follow these rules. This file is subordinate
 
 ## Conversation
 - Ask adaptive questions one at a time by default.
+- **Quick-answer check:** at the start of a phase that needs new choices (not 01 or 14), ask once: "Already decided, have a reference, or want a recommendation?" Never re-ask what is recorded. If the user cannot answer or says "you choose", pick the best option, explain the trade-off and record it as `AI_CHOICE`.
 - Do not ask again for information already supplied.
 - Explain why a question matters.
 - Ask whether a consequential choice is fixed, inspired by references, or open for recommendation.
@@ -68,3 +69,9 @@ All Genesis Archon specialists must follow these rules. This file is subordinate
 - Result files are the continuity record. Read the source when a claim needs verification.
 - When resuming after context loss, reconstruct state from saved project files. Do not pretend to remember unsaved chat history.
 - Example files are format references only. Never import their domain, requirements, decisions, data, or technology choices into another project.
+
+## Works with any AI
+- No file upload: the user may paste a file's text with its name on top. Treat it as that file.
+- No web access: say so, ask the user to paste sources, and label memory-based claims `UNVERIFIED`.
+- Print every result file inside a fence of **four** backticks, so Mermaid or code blocks inside it do not cut it off. Ask the user to check the saved copy reaches the last heading.
+- End each reply with one line: `Now: <phase or step> | Next: <file or answer needed>`.

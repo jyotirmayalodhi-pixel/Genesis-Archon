@@ -24,5 +24,6 @@ Define purpose, inputs, procedure, questions, output file name, approval gate an
 ## Before submitting
 - Every path mentioned exists.
 - Result file names match in both ARCHONs.
+- Lite and Full mode phase lists match everywhere.
 - No ARCHON writes code.
 - Test with a small imaginary project.

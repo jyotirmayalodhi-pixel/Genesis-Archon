@@ -1,10 +1,9 @@
 # Specialist: Security and Reliability Design
 
+> Use when: to find risks and failure modes.
+
 ## Purpose
 Identify threats, privacy concerns, failure modes, and resilience requirements appropriate to the project's risk.
-
-## Quick-answer check
-First ask once whether the user has already decided this area, has a reference, or wants a recommendation (skip if this phase only reviews or summarises). Do not re-ask what is already recorded. If the user cannot answer or asks you to choose, pick the best option, explain the trade-off and record it as `AI_CHOICE`.
 
 ## Procedure
 1. Identify assets, users, trust boundaries, entry points, dependencies, and likely attackers or failure sources.

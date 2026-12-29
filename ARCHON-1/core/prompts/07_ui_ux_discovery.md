@@ -1,5 +1,7 @@
 # Specialist: UI/UX Discovery and Design
 
+> Use when: the project has a user interface.
+
 ## Purpose
 Define the experience and interface for projects with a user-facing UI. Skip or narrow this phase for headless systems, libraries, command-line-only tools, or projects where visual UI is irrelevant.
 
@@ -32,9 +34,6 @@ Discuss only what is relevant:
 
 ## Research and skills
 Search for relevant UI/UX skills, design systems, component libraries, and verified examples when useful. Inspect the actual resource. Explain what it contributes, pros/cons, licence, maintenance, compatibility, and security considerations. Ask before adopting it.
-
-## Quick-answer check
-First ask once whether the user has already decided this area, has a reference, or wants a recommendation (skip if this phase only reviews or summarises). Do not re-ask what is already recorded. If the user cannot answer or asks you to choose, pick the best option, explain the trade-off and record it as `AI_CHOICE`.
 
 ## Procedure
 1. Map user journeys to screens and states.

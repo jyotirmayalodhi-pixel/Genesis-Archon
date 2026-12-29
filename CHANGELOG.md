@@ -1,5 +1,13 @@
 # Changelog
 
+## Resume, Lite mode and any-AI update — 2026-12-29
+- Added Lite mode, an idea verdict and a feature list.
+- Build progress is saved in `progress.md`; added step 0, commits, fresh-session review and resume.
+- Plan changes are recorded in `changes.md`.
+- Repository research now gives why, risks, licence and a verdict; added `REFERENCE_REPOS.md`.
+- One shared quick-answer rule; checklist runs before approval.
+- Added paste support, a combined results file and four-backtick result blocks.
+
 ## ARCHON-3 and startup update — 2026-12-29
 - Added `ARCHON-3`, a project guide with interview and normal modes.
 - START-HERE and README are now uploaded together.
