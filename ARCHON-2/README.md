@@ -4,6 +4,7 @@
 ARCHON-2/
 ├── START-HERE.md
 ├── README.md
+├── prompts/          the user saves every prompt here
 └── core/
     ├── BUILD_PROMPTS.md
     ├── ANTIGRAVITY.md

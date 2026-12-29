@@ -16,6 +16,7 @@
 - `ARCHON-1/README.md` is its file map and phase order.
 - `ARCHON-2/START-HERE.md` is the only startup file for the prompt designer.
 - Result files are the only thing passed from ARCHON-1 to ARCHON-2.
+- `ARCHON-3/START-HERE.md` is the only startup file for the guide, which is read-only.
 
 ## Adding a specialist prompt
 Define purpose, inputs, procedure, questions, output file name, approval gate and completion rule. Then add it to `ARCHON-1/README.md`, `ARCHON-1/core/00_MAIN.md` and the upload list in `ARCHON-2/README.md`.
@@ -23,5 +24,5 @@ Define purpose, inputs, procedure, questions, output file name, approval gate an
 ## Before submitting
 - Every path mentioned exists.
 - Result file names match in both ARCHONs.
-- Neither ARCHON writes code.
+- No ARCHON writes code.
 - Test with a small imaginary project.

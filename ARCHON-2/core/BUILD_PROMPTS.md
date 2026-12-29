@@ -34,7 +34,12 @@ Only build on `CONFIRMED`, `USER_PREFERENCE` and `AI_CHOICE` decisions. Ask abou
 - Never ask for passwords, keys or tokens.
 
 ## Output
-Write each prompt in the chat inside one code block so it can be copied. After each, show a short step list with status: `TODO`, `PASSED`, `FAILED` or `UNVERIFIED`. Create no files.
+For **every** prompt you write (build, review, fix and end-to-end):
+1. Give its file name first: `prompt_01_<step>.md`, `prompt_01_<step>_review.md`, `prompt_01_<step>_fix1.md`, and `prompt_final_check.md`.
+2. Print the prompt in one code block.
+3. Ask the user to save it in `ARCHON-2/prompts/` with that name.
+
+After each, show the step list with status: `TODO`, `PASSED`, `FAILED` or `UNVERIFIED`.
 
 ## Completion
 When all checks pass, say the build passed the agreed checks and name anything unverified. Do not call it perfect. Then give:

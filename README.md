@@ -1,34 +1,35 @@
-# Genesis Archon: how to use this project
+# Genesis Archon: start here
 
-Genesis Archon uses two AI chats to plan a new project. Neither one writes code. Only your coding tool (Antigravity, Cursor, Claude Code or another) does.
+Genesis Archon helps you plan a project with AI before any code is written. Your coding tool (Antigravity, Cursor, Claude Code or another) does the coding.
 
-| Folder | Who it is | What you get |
+| Folder | What it does | When to use it |
 |---|---|---|
-| `ARCHON-1/` | The interviewer | Result files, including your final `spec.md` |
-| `ARCHON-2/` | The prompt designer | Build prompts, written in the chat |
+| `ARCHON-1` | Interviews you and builds the plan | First |
+| `ARCHON-2` | Writes prompts for your coding tool | After the plan is finished |
+| `ARCHON-3` | Answers your doubts about the project | Any time |
 
-## Before you start
-Unzip the folder on your computer. Many chat AIs (including Gemini chat at times) cannot open a zip, so you give them the `.md` files one at a time.
+Unzip the project first. Give the AI the `.md` files, not a zip. Use a new chat for each ARCHON.
 
-## Part 1: ARCHON-1
-1. Open a new chat. Upload or paste `ARCHON-1/START-HERE.md` and send: "Read this and follow it."
-2. It asks for `ARCHON-1/README.md`, then for the other files one at a time. Give it each file it names.
-3. Answer its questions. If you cannot answer, say "you choose" and it picks the best option.
-4. At the end of each phase it prints a result file. Save it in `ARCHON-1/result/` with the exact name it gives.
-5. After all phases it asks whether you want grill mode. Type `/end-grill` to leave it.
-6. It prints your final `spec.md` and a handoff message for the next chat.
+## Step 1: Plan with ARCHON-1
+1. In the first message, upload **both** `ARCHON-1/START-HERE.md` and `ARCHON-1/README.md`. Write: "Read these and follow them."
+2. The AI asks for one file at a time. Upload the file it names.
+3. Answer its questions. Not sure? Say "you choose".
+4. When a phase ends, it gives you a result file. Download or copy it into `ARCHON-1/result/` with the same name.
+5. It asks if you saved it and if you want to add anything. Say "done" to move on.
+6. At the end it can grill you, then it gives you `spec.md`. Save it in the same folder.
 
-## Part 2: ARCHON-2
-1. Open a new chat. Upload or paste `ARCHON-2/START-HERE.md` with the handoff message.
-2. It asks for `ARCHON-2/README.md` and one core file, plus the guide for your coding tool.
-3. Upload all files from `ARCHON-1/result/` at the same time.
-4. Copy each prompt from the chat into your coding tool. Paste the tool's report back to get the next one.
+## Step 2: Build with ARCHON-2
+1. In a new chat, upload **both** `ARCHON-2/START-HERE.md` and `ARCHON-2/README.md`.
+2. Upload the files it asks for, then **all** files from `ARCHON-1/result/` together.
+3. It gives one prompt at a time, with a file name. Save it in `ARCHON-2/prompts/`.
+4. Paste the prompt into your coding tool. Paste the tool's report back to get the next one.
 
-## If a chat gets too long or is lost
-Start a new chat, give it `START-HERE.md`, then upload the result files you already saved. It continues from the next missing phase.
+## Step 3: Ask ARCHON-3 when you have doubts
+1. In a new chat, upload **both** `ARCHON-3/START-HERE.md` and `ARCHON-3/README.md`.
+2. Pick a mode: **interview** (it questions you, so you learn to explain your project) or **normal** (it explains things to you).
+3. Upload your result files, `spec.md` and saved prompts.
 
-## Never put secrets in any file
-No passwords, API keys or tokens.
+## If a chat is lost
+Open a new chat, give the START-HERE and README of that ARCHON, then your saved files. It continues from where you stopped.
 
-## License
-All rights reserved. See `LICENSE`.
+Never put passwords, API keys or tokens in any file. See `LICENSE` for terms of use.

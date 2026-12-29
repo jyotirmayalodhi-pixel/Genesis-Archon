@@ -1,5 +1,11 @@
 # Changelog
 
+## ARCHON-3 and startup update — 2026-12-29
+- Added `ARCHON-3`, a project guide with interview and normal modes.
+- START-HERE and README are now uploaded together.
+- ARCHON-1 confirms each result is saved and complete before moving on.
+- ARCHON-2 prompts are saved by the user in `ARCHON-2/prompts/`.
+
 ## Two-ARCHON structure — 2026-12-29
 - Split into `ARCHON-1` (interviewer) and `ARCHON-2` (prompt designer).
 - Files are now given to the AI one at a time; no zip access needed.

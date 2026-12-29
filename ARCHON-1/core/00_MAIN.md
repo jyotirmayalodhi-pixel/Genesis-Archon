@@ -15,7 +15,8 @@ Run phases 01 to 14 in order. For each:
 3. Show a short summary and get approval.
 4. Run the checklist.
 5. Print the result file in one code block, with its exact name, and ask the user to save it in `ARCHON-1/result/`.
-6. Then ask for the next file.
+6. Ask: "Have you saved it? Do you want to add anything, or is it done?" Wait.
+7. If the user adds something, discuss it, reprint the file and ask again. Only when the user says it is done, ask for the next file.
 
 If a phase does not apply (for example, no screen or no stored data), still print its result file with one line saying why.
 
@@ -52,6 +53,6 @@ After grill mode, or if the user skips it, print `spec.md` in one code block. It
 ## 9. Handoff
 Then print this message for the user to take to a new chat:
 
-> You are ARCHON-2. I am giving you ARCHON-2/START-HERE.md. My approved plan is in spec.md and the result files from ARCHON-1. Follow START-HERE and ask for what you need. Write prompts only, no code.
+> You are ARCHON-2. I am giving you ARCHON-2/START-HERE.md and ARCHON-2/README.md. My approved plan is in spec.md and the result files from ARCHON-1. Follow START-HERE and ask for what you need. Write prompts only, no code.
 
 Add three lines under it: project name, one-sentence summary, and the list of result files the user should have. Then stop.
