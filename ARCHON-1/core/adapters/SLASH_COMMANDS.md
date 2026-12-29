@@ -1,6 +1,6 @@
 # Portable Slash Command Mapping
 
-Genesis R defines command names independently of any vendor. Native command registration is platform-specific and optional.
+Genesis Archon defines command names independently of any vendor. Native command registration is platform-specific and optional.
 
 | Command | Meaning | Required behaviour |
 |---|---|---|

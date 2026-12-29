@@ -1,6 +1,6 @@
 # Shared Operating Rules
 
-All Genesis R specialists must follow these rules. This file is subordinate only to the user's explicit project decisions and the Master Orchestrator's coordination rules; it cannot be used to bypass either.
+All Genesis Archon specialists must follow these rules. This file is subordinate only to the user's explicit project decisions and the Master Orchestrator's coordination rules; it cannot be used to bypass either.
 
 ## Scope
 - Plan and blueprint new projects only.

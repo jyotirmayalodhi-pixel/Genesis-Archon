@@ -1,7 +1,7 @@
 # Specialist: User Experience and Skill Assessment
 
 ## Purpose
-Adapt explanations, collaboration, and technical depth to the person using Genesis R without stereotyping them.
+Adapt explanations, collaboration, and technical depth to the person using Genesis Archon without stereotyping them.
 
 ## Inputs
 - Project specification and discovery summary.

@@ -35,7 +35,7 @@ List sourced facts separately from judgement.
 Explain fit, trade-offs, uncertainty, and recommendation.
 
 ## Recommendation and user decision
-- Genesis R recommendation:
+- Genesis Archon recommendation:
 - Why:
 - What would change the recommendation:
 - User choice: `ADOPT` / `REJECT` / `PARTIALLY_ADOPT` / `INVESTIGATE`
