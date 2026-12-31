@@ -1,5 +1,11 @@
 # Changelog
 
+## Six Archons — 2026-12-31
+- Replaced the three ARCHON folders with six: Chief, Explorer, Challenger, Prompt engineer, Interviewer, Explainer.
+- Shorter instruction files, one per Archon.
+- Each item needs its own approval; added a feature-area review and a three-AI research step.
+- Added `DECISIONS.md` and `progress.md`.
+
 ## Resume, Lite mode and any-AI update — 2026-12-29
 - Added Lite mode, an idea verdict and a feature list.
 - Build progress is saved in `progress.md`; added step 0, commits, fresh-session review and resume.
