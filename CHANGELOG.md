@@ -1,5 +1,13 @@
 # Changelog
 
+## Checks and verification — 2027-01-01
+- Items are approved one at a time, or together with "yes to all" (marked BULK); missing files stop the work.
+- Added a consistency check before `spec.md` and a required file list for the Challenger.
+- Every build step now has a verify prompt and fix loop.
+- Each external API needs its own permission.
+- Free by default; paid options need a clear yes.
+- Asks single app or separate frontend and backend, with Vercel and Render rules.
+
 ## Six Archons — 2026-12-31
 - Replaced the three ARCHON folders with six: Chief, Explorer, Challenger, Prompt engineer, Interviewer, Explainer.
 - Shorter instruction files, one per Archon.

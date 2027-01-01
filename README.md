@@ -12,18 +12,24 @@ Plan a project with six AI helpers ("Archons"), then build it with Antigravity.
 | 5 Interviewer | Quizzes you on your project | ChatGPT (or Claude) | `ARCHON 5/INTERVIEWER.md` |
 | 6 Explainer | Explains things simply | Gemini | `ARCHON 6/EXPLAINER.md` |
 
+## Cost
+Everything is free by default. The AI asks before anything paid.
+
 ## How to start
 1. Unzip this folder.
 2. Open a new Gemini chat. Upload `ARCHON 1/CHIEF.md`, `DECISIONS.md` and `progress.md`.
 3. Type: **Follow CHIEF.md.**
 4. The Chief tells you which Archon to use next and what to give it.
 
+## Hosting choice
+The Chief asks whether you want one single app or a separate frontend (Vercel) and backend (Render).
+
 ## The order
 1. **Idea** - Chief, then Explorer, Challenger, back to Chief.
 2. **Technology** - same loop.
 3. **UI/UX, system design, database, security** - Challenger, one topic at a time. Unsure about a topic? Ask the Explainer first.
 4. **GitHub search** - one round with the Explorer, after the design is settled.
-5. **Build** - Prompt engineer writes a prompt, Antigravity builds it, you paste the report back.
+5. **Build** - For each step: build prompt, verify prompt in a new Antigravity session, fix any bugs, verify again, then the next step.
 6. **Check yourself** - Interviewer, any time something is built or designed.
 
 The full three-AI research loop is for big questions (idea, technology). For small ones, one AI is enough.
